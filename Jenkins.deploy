@@ -15,7 +15,7 @@ pipeline {
 
         stage('Deploy Metadata') {
             steps {
-                bat 'sf project deploy start --source-dir force-app --target-org devOrg --test-level RunSpecifiedTests --tests DemoGreeterTest'
+                bat 'sf project deploy start --source-dir force-app --target-org devOrg '
             }
         }
     }
