@@ -1,7 +1,7 @@
 pipeline{
     agent any
     stages{
-        stage('Install Node dependencies){
+        stage('Install Node dependencies'){
             steps{
                 bat 'npm install'
             }
