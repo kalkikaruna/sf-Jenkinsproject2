@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Release Priority" icon-name="standard:calibration">
+        <div class="slds-p-around_medium">
+            <p class="priority-label">Current Priority: {priority}</p>
+            <div class="slds-m-top_small">
+                <lightning-button
+                    label="Set High"
+                    variant="destructive"
+                    onclick={handleHigh}>
+                </lightning-button>
+                <lightning-button
+                    label="Set Normal"
+                    class="slds-m-left_x-small"
+                    onclick={handleNormal}>
+                </lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>
