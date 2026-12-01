@@ -1,0 +1,26 @@
+pipeline{
+    agent any
+    stages{
+        stage('Install Node dependencies){
+            steps{
+                bat 'npm install'
+            }
+        }
+        stage('Run Test Cases'){
+            steps{
+                bat 'npm run test:unit'
+            }
+        }
+    }
+    post{
+        always{
+            echo 'Stages ran first' 
+        }
+        success{
+            echo 'successfully completed LWC test'
+        }
+        failure{
+            echo 'Oh no LWC not passed tests'
+        }
+    }
+}
